@@ -3,6 +3,7 @@
 *Built using python 
 
 ##Features
+
 user input validation 
 
 computer chooses randomly 
@@ -11,7 +12,9 @@ win / lose / tie detection
 
 play again feature 
 
+
 #tech used
+
 random module 
 
 python 3
